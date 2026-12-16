@@ -5,7 +5,21 @@ and understand what each of them is before you delete anything.
 
 ![Status](https://img.shields.io/badge/status-beta-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Version](https://img.shields.io/badge/version-1.3.2-brightgreen)
+![Version](https://img.shields.io/badge/version-1.3.3-brightgreen)
+
+## What's new in 1.3.3 (Temporary files row on the System tab)
+
+- **New info row `Temporary files (user Temp folder)`** on the System (info only)
+  tab: it measures the current user's `%LOCALAPPDATA%\Temp`, shows how much is
+  occupied right now and gives generic, Microsoft-documented cleanup directions
+  - **Settings > System > Storage > Temporary files** (Cleanup recommendations),
+    **Storage Sense** for automatic cleanup, **Disk Cleanup** (`cleanmgr`), or a
+    careful manual pass over `%TEMP%` with apps closed. Nothing is deleted or
+    executed by the app, and the row has no checkbox.
+  - The shown number is **occupied space, not guaranteed freeable space**:
+    Windows' cleanup removes only old unused files and skips files held by
+    running apps or pending updates.
+  - Official instructions link: [Free up drive space in Windows](https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows).
 
 ## What's new in 1.3.2 (old versions: never touch a fresh update)
 

@@ -1302,7 +1302,7 @@ class MainWindow(QMainWindow):
         top.addWidget(icon_lbl)
         info = QLabel(
             "<b>ExtremeCleaner</b><br>"
-            "Version: 1.3.2<br>"
+            "Version: 1.3.3<br>"
             "Author: Yaroslav Litovchenko<br>"
             'Email: <a href="mailto:aigrator@gmail.com">aigrator@gmail.com</a><br>'
             'Website: <a href="https://aigrator.github.io/extremecleaner/">aigrator.github.io/extremecleaner</a><br>'

@@ -142,6 +142,17 @@
       kind: run_command
       safe: never_full
       describe: "Installers of the last feature update; safe to remove via Disk Cleanup, they re-download"
+- id: sys-temp-files
+  name: Temporary files (user Temp folder)
+  path: "%LOCALAPPDATA%/Temp"
+  kind: run_command
+  command: "Windows' own cleanup (skips files in use): Settings > System > Storage > Temporary files > tick categories > Remove files; or run cleanmgr from Win+R / Terminal > tick 'Temporary files' > OK; or turn on Storage Sense on the same Storage page. Manual: close apps first, open %TEMP% in File Explorer and delete leftovers only - locked/active files stay. Shown size = occupied now, not guaranteed freeable"
+  category: system
+  safe: never_full
+  describe: "Shared scratch folder of all apps: installers, update packages, caches, logs, crash leftovers. Windows' cleanup removes only old unused files and skips in-use ones; manual deletion can break a running app/update"
+  search: "Windows user Temp folder safe to delete clean temporary files Storage Sense Disk Cleanup"
+  docs: "https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/free-up-drive-space-in-windows"
+  os: [windows]
 - id: sys-winsxs
   name: Component store (WinSxS)
   path: "C:/Windows/WinSxS"
